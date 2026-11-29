@@ -10,4 +10,5 @@ https://youtu.be/liDDkEgE4cM (Show What You Know: Variables Week 4)\
 https://youtu.be/eYZ_BhMBH8U (Show What You Know: Conditional Loops Week 5)\
 https://youtu.be/q63RXMQZOlM (Show What You Know: If Else Week 6)\
 https://youtu.be/GEJU1zm8D8Q (Show What You Know: Nested If Else Week 7)\
-https://youtu.be/BBNVdkOQP1M (Show What You Know: Compound Conditionals Week 8)
+https://youtu.be/BBNVdkOQP1M (Show What You Know: Compound Conditionals Week 8)\
+https://youtu.be/LTyrz_BCkXk (show What You Know: Blocks Week 9)
